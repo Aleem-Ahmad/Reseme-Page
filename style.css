@@ -1,0 +1,127 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+.hero {
+    height: 20vh;
+    width: 100vw;
+    padding: 3vh 10vw;
+    background-color: skyblue;
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+}
+
+.hero img {
+    background-color: white;
+    height: 18vh;
+    width: 18vh;
+    border: 2px solid white;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.intro {
+    color: white;
+}
+
+.intro h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.intro p {
+    font-size: 1.2rem;
+}
+
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3vw;
+    justify-content: center;
+    padding: 2vh 5vw;
+}
+
+
+aside {
+    flex: 1 1 30%;
+    padding: 2vh 2vw;
+    border: 1px solid skyblue;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.body {
+    flex: 2 1 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+
+.right {
+    border: 1px solid skyblue;
+    border-radius: 20px;
+    padding: 2vh 2vw;
+    background-color: white;
+}
+
+.right ul {
+    list-style: circle;
+    padding-left: 2rem;
+}
+
+ul {
+    list-style: none;
+}
+
+li:hover {
+    color: skyblue;
+    cursor: pointer;
+}
+
+
+.contact dt {
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.contact dd {
+    margin-left: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        margin-bottom: 1rem;
+    }
+
+    main {
+        flex-direction: column;
+        padding: 2vh 5vw;
+    }
+
+    aside,
+    .right {
+        width: 100%;
+    }
+}
